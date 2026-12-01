@@ -15,7 +15,7 @@ SigmaOS drops anything that could run code when a theme is installed from a repo
 
 ## Submit a theme
 
-Fill out the [**Submit a theme**](https://github.com/omacom/sigmaos-theme-registry/issues/new?template=submit-theme.yml) form with your repository URL. That's the whole submission.
+Fill out the [**Submit a theme**](https://github.com/omacom/omarchy-theme-registry/issues/new?template=submit-theme.yml) form with your repository URL. That's the whole submission.
 
 1. A bot validates your repository the same way SigmaOS installs it, and comments the report on your issue — usually within minutes.
 2. **Passed:** a pull request is opened for a maintainer to merge. Once it is merged, your theme appears with the next catalog build, which runs every six hours.

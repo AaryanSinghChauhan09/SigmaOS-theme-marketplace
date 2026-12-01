@@ -3,7 +3,7 @@
 # with Cloudflare in front for TLS/CDN. Fill in the host and registry before `kamal setup`.
 service: sigmaos-themes
 
-image: omacom/sigmaos-themes
+image: omacom/omarchy-themes
 
 servers:
   web:
