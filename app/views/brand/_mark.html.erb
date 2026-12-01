@@ -1,10 +1,10 @@
-<%# Omarchy mark with the banded brand gradient built from --primary (follows light/dark mode). %>
+<%# SigmaOS mark with the banded brand gradient built from --primary (follows light/dark mode). %>
 <% bands = [ [ "color-mix(in oklch, var(--primary) 55%, white)", 5 ], [ "color-mix(in oklch, var(--primary) 80%, white)", 2 ], [ "var(--primary)", 4 ], [ "color-mix(in oklch, var(--primary) 75%, black)", 3 ], [ "color-mix(in oklch, var(--primary) 50%, black)", 5 ] ]
    total = bands.sum { |(_, rows)| rows }
    stops = []
    rows = 0
    bands.each { |(color, band)| stops << [ rows.to_f / total, color ] << [ (rows + band).to_f / total, color ]; rows += band }
-   gradient_id = "omarchy-mark-gradient-#{SecureRandom.hex(4)}" %>
+   gradient_id = "sigmaos-mark-gradient-#{SecureRandom.hex(4)}" %>
 <svg viewBox="0 0 1200 1200" fill="none" aria-hidden="true" class="<%= local_assigns[:class] %>">
   <defs>
     <linearGradient id="<%= gradient_id %>" x1="0" y1="0" x2="0" y2="1">

@@ -1,13 +1,13 @@
 # Exposes a theme's palette as CSS custom properties (--p-*) for the desktop preview.
 # Only the nine required keys are guaranteed by the registry; the rest are derived the way
-# `omarchy-theme-color` derives them, so the mock matches what the theme looks like installed.
+# `sigmaos-theme-color` derives them, so the mock matches what the theme looks like installed.
 # Anything that is not a hex colour is ignored (the values come from an external catalog).
 module PaletteHelper
   HEX = /\A#(?:\h{3}|\h{4}|\h{6}|\h{8})\z/
 
   REQUIRED = %w[accent background foreground red yellow green cyan blue magenta].freeze
 
-  # key => fallback expression, in Omarchy's derivation order (later ones may reference earlier vars).
+  # key => fallback expression, in SigmaOS's derivation order (later ones may reference earlier vars).
   DERIVED = {
     "bright_red" => "color-mix(in srgb, var(--p-red) 80%, white)",
     "bright_yellow" => "color-mix(in srgb, var(--p-yellow) 80%, white)",
@@ -22,7 +22,7 @@ module PaletteHelper
     "darker_background" => "color-mix(in srgb, var(--p-background) 50%, black)",
     "lighter_background" => "var(--p-background)",
     "muted" => "var(--p-dark-foreground)",
-    # Omarchy falls back to muted, then background; a slightly tinted mix keeps the mock legible.
+    # SigmaOS falls back to muted, then background; a slightly tinted mix keeps the mock legible.
     "selection" => "color-mix(in oklab, var(--p-foreground) 15%, var(--p-background))",
     "orange" => "var(--p-yellow)",
     "brown" => "color-mix(in srgb, var(--p-orange) 50%, black)",

@@ -55,6 +55,6 @@ Rails.application.configure do
 
   # Cloudflare and kamal-proxy both forward the original Host, so DNS rebinding protection can
   # be enabled here once the domain is live.
-  # config.hosts = [ "themes.omarchy.org" ]
+  # config.hosts = [ "themes.sigmaos.org" ]
   # config.host_authorization = { exclude: ->(request) { request.path == "/up" } }
 end

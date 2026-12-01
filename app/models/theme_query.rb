@@ -6,7 +6,7 @@ class ThemeQuery
   # Spectral order, matching the registry's hue buckets.
   HUES = %w[red orange yellow green teal blue purple pink gray].freeze
   # Everything sortable comes from the catalog itself. Popularity sorts need install counts,
-  # which arrive with the Omarchy CLI.
+  # which arrive with the SigmaOS CLI.
   SORTS = { "name" => "Name", "new" => "Newest", "stars" => "Stars" }.freeze
 
   HUE_SWATCHES = {

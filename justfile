@@ -39,7 +39,7 @@ security:
 
 # Refresh data/catalog.json (the fallback used when the CDN is unreachable and in tests)
 snapshot:
-    curl -fsS "${CDN_BASE_URL:-https://cdn.themes.omarchy.org}/v1/catalog.json" -o data/catalog.json
+    curl -fsS "${CDN_BASE_URL:-https://cdn.themes.sigmaos.org}/v1/catalog.json" -o data/catalog.json
     @echo "data/catalog.json: $(jq '.themes | length' data/catalog.json) themes"
 
 console:

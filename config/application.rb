@@ -11,19 +11,19 @@ require "rails/test_unit/railtie"
 # you've limited to :test, :development, or :production.
 Bundler.require(*Rails.groups)
 
-module OmarchyMarketplaceSite
+module SigmaOSMarketplaceSite
   class Application < Rails::Application
     # Initialize configuration defaults for originally generated Rails version.
     config.load_defaults 8.1
 
-    # Where omacom/omarchy-theme-registry publishes the catalog (R2). Same variable
+    # Where omacom/sigmaos-theme-registry publishes the catalog (R2). Same variable
     # name the registry uses. Set CDN_BASE_URL in .env locally and in
     # config/deploy.yml for the server; the default is the production domain.
-    config.x.cdn_base_url = (ENV["CDN_BASE_URL"].presence || "https://cdn.themes.omarchy.org").delete_suffix("/")
+    config.x.cdn_base_url = (ENV["CDN_BASE_URL"].presence || "https://cdn.themes.sigmaos.org").delete_suffix("/")
     config.x.catalog_url = ENV["CATALOG_URL"].presence || "#{config.x.cdn_base_url}/v1/catalog.json"
 
     # Where themes are submitted: the registry's "Submit a theme" issue form.
-    config.x.registry_url = "https://github.com/omacom/omarchy-theme-registry"
+    config.x.registry_url = "https://github.com/omacom/sigmaos-theme-registry"
     config.x.submit_url = "#{config.x.registry_url}/issues/new?template=submit-theme.yml"
 
     # Please, add to the `ignore` list any other `lib` subdirectories that do

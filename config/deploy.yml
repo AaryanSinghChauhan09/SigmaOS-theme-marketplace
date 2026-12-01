@@ -1,9 +1,9 @@
-# Kamal deployment for themes.omarchy.org.
+# Kamal deployment for themes.sigmaos.org.
 # Target: a single Digital Ocean droplet (Ubuntu, Docker installed by `kamal setup`),
 # with Cloudflare in front for TLS/CDN. Fill in the host and registry before `kamal setup`.
-service: omarchy-themes
+service: sigmaos-themes
 
-image: omacom/omarchy-themes
+image: omacom/sigmaos-themes
 
 servers:
   web:
@@ -13,7 +13,7 @@ servers:
 # (set the Cloudflare SSL mode to "Full (strict)"), or set ssl: false and use an Origin Certificate.
 proxy:
   ssl: true
-  host: themes.omarchy.org
+  host: themes.sigmaos.org
 
 registry:
   # Digital Ocean Container Registry (registry.digitalocean.com/<namespace>) or GHCR (ghcr.io).
@@ -26,7 +26,7 @@ env:
   secret:
     - RAILS_MASTER_KEY
   clear:
-    # Temporary R2 public dev URL; switch to https://cdn.themes.omarchy.org when the domain is live.
+    # Temporary R2 public dev URL; switch to https://cdn.themes.sigmaos.org when the domain is live.
     CDN_BASE_URL: https://pub-98465b4520f24f9a8f162c4f722a293f.r2.dev
     WEB_CONCURRENCY: 2
 

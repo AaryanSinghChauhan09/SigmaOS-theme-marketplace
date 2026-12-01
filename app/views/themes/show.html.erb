@@ -1,9 +1,9 @@
-<% content_for :title, "#{@theme.name} — Omarchy Themes" %>
-<% content_for :description, (@theme.description.presence || "#{@theme.name}, a #{@theme.mode} community theme for Omarchy by #{@theme.artist_login}.") %>
+<% content_for :title, "#{@theme.name} — SigmaOS Themes" %>
+<% content_for :description, (@theme.description.presence || "#{@theme.name}, a #{@theme.mode} community theme for SigmaOS by #{@theme.artist_login}.") %>
 <% content_for :body_style, theme_primary_style(@theme) %>
 <% content_for :head do %>
-  <%= render "shared/social_meta", title: "#{@theme.name} — Omarchy theme",
-        description: @theme.description.presence || "A #{@theme.mode} community theme for Omarchy by #{@theme.artist_login}.",
+  <%= render "shared/social_meta", title: "#{@theme.name} — SigmaOS theme",
+        description: @theme.description.presence || "A #{@theme.mode} community theme for SigmaOS by #{@theme.artist_login}.",
         url: theme_url(@theme), theme: @theme %>
 <% end %>
 
@@ -64,7 +64,7 @@
         </div>
       </div>
       <p class="border-t border-border px-4 py-2.5 text-xs text-muted-foreground">
-        Installs the validated commit <span class="font-mono text-foreground"><%= @theme.short_commit %></span>. Or browse from Omarchy: menu → <span class="text-foreground">Install → Style → Theme</span>.
+        Installs the validated commit <span class="font-mono text-foreground"><%= @theme.short_commit %></span>. Or browse from SigmaOS: menu → <span class="text-foreground">Install → Style → Theme</span>.
       </p>
     </div>
 

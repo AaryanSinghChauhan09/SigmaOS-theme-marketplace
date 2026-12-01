@@ -1,8 +1,8 @@
-<% content_for :title, "Themes by #{@login} — Omarchy Themes" %>
-<% content_for :description, "#{pluralize(@themes.size, 'community theme')} for Omarchy by #{@login}." %>
+<% content_for :title, "Themes by #{@login} — SigmaOS Themes" %>
+<% content_for :description, "#{pluralize(@themes.size, 'community theme')} for SigmaOS by #{@login}." %>
 <% content_for :head do %>
-  <%= render "shared/social_meta", title: "Themes by #{@login} — Omarchy Themes",
-        description: "#{pluralize(@themes.size, 'community theme')} for Omarchy by #{@login}.",
+  <%= render "shared/social_meta", title: "Themes by #{@login} — SigmaOS Themes",
+        description: "#{pluralize(@themes.size, 'community theme')} for SigmaOS by #{@login}.",
         url: artist_url(@login), theme: @themes.find(&:featured?) || @themes.max_by(&:stars) %>
 <% end %>
 <section class="border-b border-border">

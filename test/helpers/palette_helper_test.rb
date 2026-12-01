@@ -7,7 +7,7 @@ class PaletteHelperTest < ActionView::TestCase
     Theme.new("slug" => "x", "name" => "X", "colors" => colors)
   end
 
-  test "emits required colours and derives the rest like omarchy-theme-color" do
+  test "emits required colours and derives the rest like sigmaos-theme-color" do
     style = palette_style(theme_with("accent" => "#ff0000", "background" => "#000000", "foreground" => "#ffffff"))
     assert_includes style, "--p-accent: #ff0000"
     assert_includes style, "--p-bright-red: color-mix(in srgb, var(--p-red) 80%, white)"

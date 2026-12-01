@@ -64,7 +64,7 @@ class Catalog
     # nil when the fetch failed, :not_modified when the CDN says the catalog is unchanged.
     def fetch_remote
       uri = URI(url)
-      headers = { "Accept" => "application/json", "User-Agent" => "omarchy-themes-site" }
+      headers = { "Accept" => "application/json", "User-Agent" => "sigmaos-themes-site" }
       headers["If-None-Match"] = @etag if @etag && @last_fetched
       res = Net::HTTP.start(uri.host, uri.port, use_ssl: uri.scheme == "https", open_timeout: 5, read_timeout: 10) do |http|
         http.get(uri.request_uri, headers)

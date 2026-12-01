@@ -1,7 +1,7 @@
-# One entry of the published catalog (see omacom/omarchy-theme-registry, packages/schema).
+# One entry of the published catalog (see omacom/sigmaos-theme-registry, packages/schema).
 # Plain value object: the catalog is read-only on the site side.
 class Theme
-  # Entries seeded from omarchy.org on this date are not "new" — only later submissions are.
+  # Entries seeded from sigmaos.org on this date are not "new" — only later submissions are.
   IMPORT_DATE = Date.new(2026, 9, 7)
   NEW_FOR_DAYS = 14
 
