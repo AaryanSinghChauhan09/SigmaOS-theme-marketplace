@@ -3,7 +3,7 @@
 # with Cloudflare in front for TLS/CDN. Fill in the host and registry before `kamal setup`.
 service: sigmaos-themes
 
-image: omacom/omarchy-themes
+image: AaryanSinghChauhan09/sigmaos-themes
 
 servers:
   web:
@@ -18,7 +18,7 @@ proxy:
 registry:
   # Digital Ocean Container Registry (registry.digitalocean.com/<namespace>) or GHCR (ghcr.io).
   server: <%= ENV.fetch("KAMAL_REGISTRY_SERVER", "ghcr.io") %>
-  username: <%= ENV.fetch("KAMAL_REGISTRY_USERNAME", "omacom") %>
+  username: <%= ENV.fetch("KAMAL_REGISTRY_USERNAME", "AaryanSinghChauhan09") %>
   password:
     - KAMAL_REGISTRY_PASSWORD
 
