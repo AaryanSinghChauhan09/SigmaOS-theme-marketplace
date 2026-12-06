@@ -37,7 +37,7 @@ jobs:
         env:
           RAILS_ENV: test
         run: bin/rails test
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4 # v5
         if: failure()
         with:
           name: test-logs
