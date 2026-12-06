@@ -1,4 +1,4 @@
-# One entry of the published catalog (see omacom/omarchy-theme-registry, packages/schema).
+# One entry of the published catalog (see AaryanSinghChauhan09/SigmaOS-theme-registry, packages/schema).
 # Plain value object: the catalog is read-only on the site side.
 class Theme
   # Entries seeded from sigmaos.org on this date are not "new" — only later submissions are.

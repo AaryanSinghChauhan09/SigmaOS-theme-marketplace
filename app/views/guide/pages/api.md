@@ -1,6 +1,6 @@
 # Catalog API
 
-The marketplace is built on a static, versioned catalog published by [omacom/omarchy-theme-registry](https://github.com/omacom/omarchy-theme-registry). It is plain JSON on a CDN, so anything — this site, the SigmaOS client, your own tooling — can read it without a database or an API key.
+The marketplace is built on a static, versioned catalog published by [AaryanSinghChauhan09/SigmaOS-theme-registry](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-registry). It is plain JSON on a CDN, so anything — this site, the SigmaOS client, your own tooling — can read it without a database or an API key.
 
 | Path | Purpose |
 | --- | --- |

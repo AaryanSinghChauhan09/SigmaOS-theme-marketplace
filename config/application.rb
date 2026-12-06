@@ -23,7 +23,7 @@ module SigmaOSMarketplaceSite
     config.x.catalog_url = ENV["CATALOG_URL"].presence || "#{config.x.cdn_base_url}/v1/catalog.json"
 
     # Where themes are submitted: the registry's "Submit a theme" issue form.
-    config.x.registry_url = "https://github.com/omacom/omarchy-theme-registry"
+    config.x.registry_url = "https://github.com/AaryanSinghChauhan09/SigmaOS-theme-registry"
     config.x.submit_url = "#{config.x.registry_url}/issues/new?template=submit-theme.yml"
 
     # Please, add to the `ignore` list any other `lib` subdirectories that do
