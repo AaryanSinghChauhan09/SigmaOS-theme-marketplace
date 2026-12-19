@@ -1,6 +1,6 @@
 ---
 name: sigmaos-theme-marketplace-maintenance
-description: Maintain SigmaOS-theme-marketplace (sigmaos): Maintain SigmaOS-theme-marketplace implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-theme-marketplace (sigmaos): Maintain SigmaOS-theme-marketplace implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-theme-marketplace Maintenance & Parity Skill
