@@ -1,5 +1,6 @@
 [component]
 name = "theme-marketplace"
+description = "> Forked from [AaryanSinghChauhan09/SigmaOS-theme-marketplace](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-marketplace) (MIT). See `SIGMAOS_FORK.md`"
 id = "sigmaos-theme-marketplace"
 kind = "component"
 license = "GPL-3.0-or-later"
