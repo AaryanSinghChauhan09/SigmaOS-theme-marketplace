@@ -1,6 +1,6 @@
 # SigmaOS-theme-marketplace Component Wiki
 
-SigmaOS SigmaOS-theme-marketplace component
+SigmaOS-theme-marketplace — Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks
 
 ## Overview
 
