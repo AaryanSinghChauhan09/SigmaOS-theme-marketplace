@@ -1,7 +1,5 @@
 # SigmaOS-theme-marketplace
 
-> Forked from [AaryanSinghChauhan09/SigmaOS-theme-marketplace](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-marketplace) (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-theme-marketplace` is a SigmaOS component repository. It follows the fleet-wide
