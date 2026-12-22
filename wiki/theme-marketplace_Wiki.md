@@ -6,7 +6,7 @@ SigmaOS-theme-marketplace — Desktop/UI component for SigmaOS, inspired by Debi
 
 SigmaOS-theme-marketplace is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-theme-marketplace`
 
 **Depends on:** (none)
 
