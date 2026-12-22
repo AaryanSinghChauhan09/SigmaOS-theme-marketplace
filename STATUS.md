@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Community theme marketplace
+- **Description:** SigmaOS-theme-marketplace — Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks.
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `theme-marketplace` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
