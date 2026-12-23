@@ -1,6 +1,6 @@
 # SigmaOS-theme-marketplace
 
-- **Description:** SigmaOS-theme-marketplace — Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks.
+- **Description:** Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks.
 - **Kind:** component
 - **Language:** Shell · **Maturity:** Implemented
 - **Implementation:** No source files detected yet (meta/docs scaffold)

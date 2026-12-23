@@ -1,6 +1,6 @@
 [component]
 name = "theme-marketplace"
-description = "SigmaOS-theme-marketplace — Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks."
+description = "Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks."
 id = "sigmaos-theme-marketplace"
 kind = "component"
 license = "GPL-3.0-or-later"
