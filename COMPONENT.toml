@@ -1,5 +1,5 @@
 [component]
-name = "theme-marketplace"
+name = "SigmaOS-theme-marketplace"
 description = "Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks."
 id = "sigmaos-theme-marketplace"
 kind = "component"
