@@ -15,4 +15,4 @@ provides = ["sigmaos-theme-marketplace"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
