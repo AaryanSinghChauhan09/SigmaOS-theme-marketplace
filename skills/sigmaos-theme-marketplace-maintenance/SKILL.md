@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-theme-marketplace` code, tests, manif
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-theme-marketplace" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
